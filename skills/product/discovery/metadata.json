@@ -1,0 +1,14 @@
+{
+    "id": "product.discovery",
+    "name": "Product Discovery",
+    "version": "1.0.0",
+    "status": "official",
+    "domain": "product",
+    "owner": "my_skills",
+    "description": "Executa discovery de produto a partir de uma ideia",
+    "tags": [
+        "product",
+        "discovery",
+        "validation"
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "product.discovery": {
+        "enabled": true,
+        "domain": "product",
+        "commands": [
+            "/idea",
+            "/discovery"
+        ]
+    }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "my-skills",
+  "version": "1.0.0-mvp",
+  "private": true,
+  "description": "Plataforma My Skills — MVP",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/cli/index.ts",
+    "create:structure": "node scripts_main/create-structure.js",
+    "idea": "tsx src/cli/index.ts /idea"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
